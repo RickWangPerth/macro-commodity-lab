@@ -1,0 +1,21 @@
+# This is a generic Dockerfile template.
+# Please update the FROM image and build steps according to your project's language (e.g., Python, Node.js, Go).
+
+# Example for Python:
+# FROM python:3.11-slim
+# WORKDIR /app
+# COPY requirements.txt .
+# RUN pip install --no-cache-dir -r requirements.txt
+# COPY . .
+# CMD ["python", "main.py"]
+
+# Example for Node.js:
+# FROM node:18-alpine
+# WORKDIR /app
+# COPY package*.json ./
+# RUN npm install
+# COPY . .
+# CMD ["npm", "start"]
+
+FROM alpine:latest
+CMD ["echo", "Please configure your DockerFile with your application's environment!"]
